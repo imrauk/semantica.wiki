@@ -1,4 +1,4 @@
-# Welcome to the **Semantica**
+#  **Semantica**
 ## a sentence to sentence semantic similarity system
 
 
